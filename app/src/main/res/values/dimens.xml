@@ -1,0 +1,4 @@
+<resources>
+    <dimen name="swatch_size">44dp</dimen>
+    <dimen name="swatch_margin">6dp</dimen>
+</resources>

@@ -1,0 +1,9 @@
+<resources>
+    <color name="background">#FF101114</color>
+    <color name="button_bg">#FF22252B</color>
+    <color name="text_primary">#FFF2F2F2</color>
+    <color name="text_secondary">#FFA0A4AC</color>
+    <color name="light_on">#FFFFD54F</color>
+    <color name="on_light_on">#FF1A1A1A</color>
+    <color name="accent">#FFFFD54F</color>
+</resources>
